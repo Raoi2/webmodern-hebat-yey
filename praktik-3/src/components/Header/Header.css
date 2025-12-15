@@ -1,0 +1,31 @@
+.app-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #fff;
+  padding: 16px 0;
+}
+
+.header-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.header-title { margin: 0; font-weight: 700; font-size: 22px; }
+.header-subtitle { margin: 2px 0 0; opacity: .9; font-size: 14px; }
+
+.user-info { display: flex; align-items: center; gap: 10px; }
+.user-avatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid rgba(255, 255, 255, .3);
+}
+
+@media (max-width: 768px) {
+  .header-content { flex-direction: column; text-align: center; }
+}
